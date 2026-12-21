@@ -28,7 +28,7 @@ I turn raw, messy data into clear insights and useful decisions.
 - Building projects in R, SQL, Excel and Power BI
 
 ## 📫 Contact
-- LinkedIn: www.linkedin.com/in/breezekld
+- LinkedIn: www.linkedin.com/in/riversdan
 - Email: danoseniferan@gmail.com
 <!--
 **Daniel-Oseni/Daniel-Oseni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
