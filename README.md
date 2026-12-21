@@ -1,5 +1,35 @@
-## Hi there 👋
+# Hi, I'm Daniel Oseni 👋
 
+Statistics graduate of Ekiti State University (EKSU), Nigeria.
+I turn raw, messy data into clear insights and useful decisions.
+
+## 🛠️ Tools & Skills
+
+| Area | Tools |
+| Statistical analysis | R (RStudio), logistic regression, hypothesis testing, K-Means clustering |
+| Data cleaning & analysis | Excel (XLOOKUP, INDEX/MATCH, SUMIFS, nested IF/IFS, PivotTables) |
+| Databases | SQL (queries, joins, filtering, aggregation) |
+| Dashboards & reporting | Power BI (data modelling, DAX basics, interactive dashboards) |
+| Visualization | ggplot2, Power BI, Excel charts |
+
+## 📊 Featured Projects
+
+- **[Logistic Regression for Predicting a Health Condition in Ekiti State](link)**
+  Final year research project (B.Sc. Statistics, EKSU). Binary logistic regression in R using age, BMI, blood pressure, pulse and fasting blood sugar. Evaluated with AUC and odds ratios.
+- **[Data Cleaning Project (Excel)](link)**
+  Cleaned a messy dataset: duplicates, missing values, inconsistent categories. Includes a cleaning log.
+- **[SQL Data Analysis](link)**
+  Answered business questions using joins, grouping, and aggregation.
+- **[Power BI Dashboard](link)**
+  Interactive dashboard with KPIs and filters.
+
+  ## 🎯 Currently
+- Open to data analyst and entry-level analytics roles
+- Building projects in R, SQL, Excel and Power BI
+
+## 📫 Contact
+- LinkedIn: www.linkedin.com/in/breezekld
+- Email: danoseniferan@gmail.com
 <!--
 **Daniel-Oseni/Daniel-Oseni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
