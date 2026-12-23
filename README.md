@@ -16,7 +16,7 @@ I turn raw, messy data into clear insights and useful decisions.
 
 - **[Logistic Regression for Predicting a Health Condition in Ekiti State](link)**
   Final year research project (B.Sc. Statistics, EKSU). Binary logistic regression in R using age, BMI, blood pressure, pulse and fasting blood sugar. Evaluated with AUC and odds ratios.
-- **[Data Cleaning Project (Excel)](link)**
+- **[Data Cleaning Project (Excel)](https://github.com/Daniel-Oseni/Data-Cleaning-Excel-Project.git)**
   Cleaned a messy dataset: duplicates, missing values, inconsistent categories. Includes a cleaning log.
 - **[SQL Data Analysis](link)**
   Answered business questions using joins, grouping, and aggregation.
